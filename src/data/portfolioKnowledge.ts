@@ -375,6 +375,125 @@ The project gallery supports category filtering,
 keyword searching, and links to project details.
 
 ============================================================
+PROJECT 5: STAT STUDIO
+============================================================
+
+Title:
+Stat Studio — Data Analytics Workspace
+
+Category:
+Data Analytics
+
+Overview:
+Stat Studio is a self-developed full-stack analytics workspace
+that brings data import, profiling, descriptive statistics,
+data cleaning, transformation, statistical analysis and
+prediction into a single interactive application.
+
+The application is designed to make statistical workflows
+more accessible while preserving original source files.
+It is currently showcased as a local analytical workspace.
+
+Data import and profiling:
+- Excel XLSX, XLS and XLSM, CSV, TSV and Parquet support
+- Worksheet selection for spreadsheet files
+- Dataset dimensions and automatic variable type detection
+- Numerical, categorical and date variable summaries
+- Missing cell and duplicate row detection
+- Interactive column inventory and dataset preview
+- Descriptive statistics, category frequencies and date ranges
+
+Data cleaning and preparation:
+- Missing values
+- Duplicate rows
+- Smart validation for potentially invalid values
+- Inconsistent text detection
+- Unusual values (outliers)
+- Empty, constant or duplicate column checks
+- User-defined validation rules
+- Review findings before applying corrections
+- Work on a separate working dataset; preserve original files
+- Data transformation workspace and preparation history
+- Review and undo confirmed preparation changes
+
+Statistical analysis methods shown in the application:
+- Numerical distributions and categorical frequencies
+- Shapiro-Wilk normality test
+- Pearson, Spearman and Kendall correlation
+- Welch independent samples t-test and paired samples t-test
+- Mann-Whitney / Wilcoxon rank-sum test
+- Wilcoxon signed-rank test
+- Kruskal-Wallis test
+- Chi-square test of categorical association
+- Fisher's exact test
+- Analysis of variance (ANOVA)
+- Multiple linear regression
+- Classification and logistic regression
+- Exploratory time trend analysis
+
+Model interpretation and prediction:
+- Statistical method selection and readiness information
+- Model coefficients, individual and overall significance
+- Reference categories and non-estimable coefficients
+- Model performance and assumption checks
+- Simple and Detailed result explanations
+- Interactive predictor inputs and prediction for supported models
+- Prediction intervals for supported models
+- Explain assumptions, limitations and prediction uncertainty
+
+Large dataset demonstration:
+The application was demonstrated with a synthetic dataset
+containing 1,000,000 records and 16 variables.
+
+The dataset profile reported:
+- 7 numerical variables
+- 8 categorical variables
+- 1 date variable
+- 1,750 missing cells
+- 500 duplicate rows
+
+The cleaning interface also displayed:
+- 1,050 smart validation findings
+- 500,600 inconsistent text findings
+- 16,130 unusual value findings
+- 0 column issues and 0 custom rule findings at that point
+
+These are demonstration findings from synthetic data.
+Issue categories can overlap and do not all count the same
+unit. Do not add them together as a count of affected rows.
+An unusual value is not automatically an erroneous value.
+The demonstration is not a timed performance benchmark or
+proof of validated predictive accuracy.
+
+Technical architecture:
+- React, TypeScript and Vite frontend
+- R backend for data processing and statistical computing
+- Plumber REST API connecting frontend and backend
+- DuckDB for analytical data processing
+- Local workspace with an original source and working dataset
+
+Project status:
+Stat Studio is an evolving personal development project.
+The portfolio showcases application screenshots, the synthetic
+large dataset demonstration and source code. No public live
+application demo is listed. Do not claim that a hosted demo,
+formal performance benchmark, maximum tested file size or
+out-of-sample prediction validation has been established.
+
+Portfolio project page:
+/projects/stat-studio
+
+GitHub repository:
+https://github.com/NeroReiki/analytics-workspace
+
+Key learning outcomes:
+- Full-stack analytical application development
+- R statistical computing and API integration
+- Data profiling, validation and non-destructive cleaning
+- Statistical modelling and result interpretation
+- User-centred interface design and performance optimization
+
+============================================================
 NERO AI: PORTFOLIO ASSISTANT
 ============================================================
 
@@ -407,6 +526,7 @@ NERO AI can answer questions about:
 - Personal Finance Dashboard
 - Banking Data Pipeline
 - My Universe Portfolio development
+- Stat Studio data analytics workspace
 - Project tools and technologies
 - Project features and learning outcomes
 - Available project and contact links
@@ -523,10 +643,13 @@ Programming and Databases:
 - R
 - SQL
 - PostgreSQL
+- DuckDB
 
 Statistical Analysis:
 - SPSS
 - SAS
+- Statistical modelling
+- Data profiling and quality assessment
 
 Data and Automation:
 - Microsoft Excel
@@ -541,6 +664,8 @@ Web Development:
 - React
 - Next.js
 - Tailwind CSS
+- Vite
+- R Plumber REST API
 
 Development Tools:
 - Visual Studio Code
@@ -591,6 +716,11 @@ PROJECT ACCURACY
 - Do not claim that a banking Power BI dashboard exists.
 - When discussing banking project results, use the
   verified record counts provided above.
+- Stat Studio's one-million-record demonstration uses synthetic data.
+- Do not treat its quality-check findings as mutually exclusive
+  or claim that all outliers are errors.
+- Do not claim verified performance timings, predictive accuracy,
+  or a publicly hosted Stat Studio demo.
 
 NERO AI ACCURACY
 - NERO AI is powered by the Gemini API.

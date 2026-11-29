@@ -5,6 +5,7 @@ import { finalYearProject } from "./projects/finalYearProject";
 import { financeDashboardProject } from "./projects/financeDashboard";
 import { bankingDataPipelineProject } from "./projects/bankingDataPipeline";
 import { myUniversePortfolioProject } from "./projects/myUniversePortfolio";
+import { statStudioProject } from "./projects/statStudio";
 
 import type { Project } from "./projectTypes";
 
@@ -27,6 +28,7 @@ export const projects: Project[] = [
   financeDashboardProject,
   bankingDataPipelineProject,
   myUniversePortfolioProject,
+  statStudioProject,
 ];
 
 // #endregion

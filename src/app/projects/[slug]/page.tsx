@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { projects } from "@/data/projects";
+import ExpandableProjectImage from "@/components/projects/ExpandableProjectImage";
 
 // #region PAGE TYPES
 
@@ -292,18 +293,13 @@ const previewImages = (
                 {/* #region OPTIONAL SECTION IMAGE */}
 
                 {section.image && (
-                  <div className="relative mt-7 h-56 overflow-hidden rounded-2xl border border-white/15 bg-[#07152C]/50 sm:h-80">
-
-                    <Image
-                      src={section.image}
-                      alt={`${section.title} screenshot`}
-                      fill
-                      sizes="(max-width: 1024px) 100vw, 960px"
-                      className="object-contain"
-                    />
-
-                  </div>
-                )}
+  <div className="mt-7 w-full">
+    <ExpandableProjectImage
+      src={section.image}
+      alt={`${project.title} — ${section.title}`}
+    />
+  </div>
+)}
 
                 {/* #endregion */}
 

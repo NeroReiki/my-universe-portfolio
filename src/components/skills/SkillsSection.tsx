@@ -853,14 +853,15 @@ export default function SkillsSection() {
   // #endregion
 
   return (
-<section
-  id="skills"
-  className="
-    relative z-30 -mt-40 isolate
-    min-h-screen overflow-hidden
-    bg-transparent text-white
-  "
->
+  <section
+    id="skills"
+    className="
+      pointer-events-none
+      relative z-30 -mt-40 isolate
+      min-h-screen overflow-hidden
+      bg-transparent text-white
+    "
+  >
       {/* #region GALAXY BACKGROUND */}
 
       <SkillsBackground />
@@ -878,7 +879,7 @@ export default function SkillsSection() {
 >
         {/* #region INTRODUCTION */}
 
-        <section className="mb-12">
+        <section className="pointer-events-auto mb-12">
           <p
             className="
               mb-5 text-sm font-semibold
@@ -920,7 +921,10 @@ export default function SkillsSection() {
 
         {/* #region SKILLS SECTION */}
 
-        <section aria-label="Technical skills">
+        <section
+          aria-label="Technical skills"
+          className="pointer-events-auto"
+        >
           {/* SECTION HEADING */}
 
           <div className="mb-8">

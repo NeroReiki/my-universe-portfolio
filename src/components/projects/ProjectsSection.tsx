@@ -537,7 +537,7 @@ export default function ProjectsSection() {
       {/* PAGE CONTENT */}
       {/* ====================================== */}
 
-      <div className="relative z-10 mx-auto max-w-7xl px-5 pb-24 pt-[19rem] sm:px-6 md:px-10">
+      <div className="relative z-10 mx-auto max-w-7xl px-5 pb-48 pt-[19rem] sm:px-6 md:px-10">
 
         {/* HERO */}
 
